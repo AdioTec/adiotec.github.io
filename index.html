@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adiotec LLC</title>
+<meta name="description" content="Adiotec LLC is an Arizona company that builds practical apps and digital tools for working crews and small businesses.">
+<link rel="icon" href="img/job-pile.png">
+<style>
+  :root {
+    --bg: #fafaf7; --surface: #ffffff; --text: #1c1c1a; --muted: #5d5d57;
+    --line: #e4e3dc; --accent: #f2b705; --accent-ink: #1c1c1a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141412; --surface: #1e1e1b; --text: #f2f1ec; --muted: #a9a8a0;
+      --line: #2f2f2b; --accent: #f2b705; --accent-ink: #141412;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 20px; }
+  header { padding: 28px 0; border-bottom: 1px solid var(--line); }
+  header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+  .brand { font-weight: 800; font-size: 22px; letter-spacing: -0.02em; }
+  .brand span { color: var(--muted); font-weight: 500; }
+  nav a { color: var(--muted); text-decoration: none; margin-left: 18px; font-size: 15px; }
+  nav a:hover { color: var(--text); }
+  .hero { padding: 72px 0 56px; }
+  h1 { font-size: clamp(32px, 6vw, 48px); line-height: 1.1; letter-spacing: -0.03em; margin: 0 0 18px; }
+  .hero p { font-size: 19px; color: var(--muted); max-width: 620px; margin: 0; }
+  h2 { font-size: 14px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin: 0 0 18px; }
+  section { padding: 40px 0; border-top: 1px solid var(--line); }
+  .card {
+    display: flex; gap: 22px; align-items: flex-start;
+    background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 24px;
+  }
+  .card img { width: 84px; height: 84px; border-radius: 18px; flex: none; }
+  .card h3 { margin: 0 0 6px; font-size: 22px; }
+  .card p { margin: 0 0 10px; color: var(--muted); }
+  .pill {
+    display: inline-block; background: var(--accent); color: var(--accent-ink);
+    font-size: 13px; font-weight: 700; padding: 3px 10px; border-radius: 999px;
+  }
+  .card a { color: var(--text); }
+  ul.what { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+  ul.what li { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; }
+  ul.what b { display: block; margin-bottom: 2px; }
+  ul.what span { color: var(--muted); font-size: 15px; }
+  .contact a { color: var(--text); font-weight: 600; }
+  footer { padding: 32px 0 48px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); }
+  footer a { color: var(--muted); }
+  @media (max-width: 520px) {
+    nav { display: none; }
+    .card { flex-direction: column; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand">Adiotec <span>LLC</span></div>
+    <nav><a href="#apps">Apps</a><a href="#what">What we do</a><a href="#contact">Contact</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <h1>Practical software for people who get real work done.</h1>
+    <p>Adiotec is an Arizona company that builds apps and digital tools for working crews and small businesses. Simple to use, reliable in the field, and built with care.</p>
+  </div>
+
+  <section id="apps">
+    <h2>Our apps</h2>
+    <div class="card">
+      <img src="img/job-pile.png" alt="Job Pile app icon">
+      <div>
+        <h3>Job Pile</h3>
+        <p>Time clock, job notes, and daily logs for crews running a pile of jobs at once. Clock in and out, add quick notes from the job site, and send each day's log to the tools your company already uses. Works offline.</p>
+        <span class="pill">Coming to Google Play and the App Store</span>
+        <p style="margin-top:12px;font-size:15px"><a href="https://job-pile.expo.app/privacy.html">Job Pile privacy policy</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="what">
+    <h2>What we do</h2>
+    <ul class="what">
+      <li><b>Mobile apps</b><span>iPhone, Android, and web from one codebase.</span></li>
+      <li><b>Websites</b><span>Clean, fast sites for small businesses.</span></li>
+      <li><b>Workflow tools</b><span>Software that replaces paper and scattered apps.</span></li>
+    </ul>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>Email <a href="mailto:adiotec.co@gmail.com">adiotec.co@gmail.com</a><br>Phoenix, Arizona</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">&copy; 2026 Adiotec LLC. All rights reserved.</div>
+</footer>
+</body>
+</html>
