@@ -47,6 +47,21 @@
     font-size: 13px; font-weight: 700; padding: 3px 10px; border-radius: 999px;
   }
   .card a { color: var(--text); }
+  .card .small { margin: 12px 0 0; font-size: 15px; }
+  .get { display: grid; align-items: start; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 14px; margin-top: 14px; }
+  .panel { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 24px; }
+  .panel h3 { margin: 0 0 10px; font-size: 19px; }
+  .panel p { margin: 10px 0 0; color: var(--muted); }
+  .panel a { color: var(--text); }
+  .steps { margin: 18px 0 0; padding: 0; list-style: none; counter-reset: step; display: grid; gap: 14px; }
+  .steps li { counter-increment: step; position: relative; padding-left: 42px; min-height: 28px; }
+  .steps li::before {
+    content: counter(step); position: absolute; left: 0; top: 0; width: 28px; height: 28px;
+    border-radius: 8px; background: var(--accent); color: var(--accent-ink);
+    font-weight: 800; font-size: 15px; line-height: 28px; text-align: center;
+  }
+  .steps b { display: block; }
+  .steps span { color: var(--muted); font-size: 15px; }
   ul.what { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
   ul.what li { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; }
   ul.what b { display: block; margin-bottom: 2px; }
@@ -81,8 +96,24 @@
       <div>
         <h3>Job Pile</h3>
         <p>Time clock, job notes, and daily logs for crews running a pile of jobs at once. Clock in and out, add quick notes from the job site, and send each day's log to the tools your company already uses. Works offline.</p>
-        <span class="pill">Coming to Google Play and the App Store</span>
-        <p style="margin-top:12px;font-size:15px"><a href="https://job-pile.expo.app/privacy.html">Job Pile privacy policy</a></p>
+        <p class="small"><a href="https://job-pile.expo.app/privacy.html">Job Pile privacy policy</a></p>
+      </div>
+    </div>
+    <div class="get" id="get">
+      <div class="panel">
+        <h3>Android</h3>
+        <span class="pill">Coming soon to Google Play</span>
+        <p>Job Pile is in Google's review now. The download button will be here as soon as it's approved.</p>
+      </div>
+      <div class="panel">
+        <h3>iPhone</h3>
+        <p>Use Job Pile today by adding it to your Home Screen. No App Store needed.</p>
+        <ol class="steps">
+          <li><b>Open <a href="https://job-pile.expo.app/">job-pile.expo.app</a> in Safari</b></li>
+          <li><b>Tap Share</b><span>The square with an arrow pointing up. If you don't see it, tap the three dots (•••) first.</span></li>
+          <li><b>Tap “Add to Home Screen”</b><span>Scroll down to find it, then tap Add.</span></li>
+          <li><b>Open Job Pile from your Home Screen</b><span>Sign in there. You only do this once.</span></li>
+        </ol>
       </div>
     </div>
   </section>
