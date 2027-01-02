@@ -53,6 +53,10 @@
   .panel h3 { margin: 0 0 10px; font-size: 19px; }
   .panel p { margin: 10px 0 0; color: var(--muted); }
   .panel a { color: var(--text); }
+  /* Google's badge file has clear space built in, so pull it back to line up with the text. */
+  .badge { display: block; width: 220px; margin: 4px 0 0 -14px; }
+  .badge img { display: block; width: 100%; height: auto; }
+  .panel .legal { margin-top: 4px; font-size: 13px; }
   .steps { margin: 18px 0 0; padding: 0; list-style: none; counter-reset: step; display: grid; gap: 14px; }
   .steps li { counter-increment: step; position: relative; padding-left: 42px; min-height: 28px; }
   .steps li::before {
@@ -102,8 +106,16 @@
     <div class="get" id="get">
       <div class="panel">
         <h3>Android</h3>
-        <span class="pill">Coming soon to Google Play</span>
-        <p>Job Pile is in Google's review now. The download button will be here as soon as it's approved.</p>
+        <!-- When Google approves Job Pile: delete the "play-soon" block and remove "hidden" from "play-live". -->
+        <div id="play-soon">
+          <span class="pill">Coming soon to Google Play</span>
+          <p>Job Pile is in Google's review now. The download button will be here as soon as it's approved.</p>
+        </div>
+        <div id="play-live" hidden>
+          <p>Install Job Pile from the Play Store.</p>
+          <a class="badge" href="https://play.google.com/store/apps/details?id=co.adiotec.jobpile"><img src="img/google-play-badge.png" width="646" height="250" alt="Get it on Google Play"></a>
+          <p class="legal">Google Play and the Google Play logo are trademarks of Google LLC.</p>
+        </div>
       </div>
       <div class="panel">
         <h3>iPhone</h3>
